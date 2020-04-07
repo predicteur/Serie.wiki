@@ -1,9 +1,9 @@
 ## Version francaise
 [Objet Mesure](https://github.com/predicteur/Serie/wiki/objet-Mesure)
 
-[wiki](https://github.com/predicteur/Serie/wiki)
+[Objet Serie](https://github.com/predicteur/Serie/objet-Serie)
 
-[wiki](https://github.com/predicteur/Serie/wiki)
+[Objet Compactor-Compressor](https://github.com/predicteur/Serie/objet-compactor---compressor)
 ## English version
 [wiki](https://github.com/predicteur/Serie/wiki)
 
