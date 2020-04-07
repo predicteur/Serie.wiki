@@ -1,3 +1,3 @@
-teret
-ddddd
-sssss* * 
+* teret
+* ddddd
+* sssss
