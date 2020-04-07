@@ -3,10 +3,10 @@
 
 [Objet Serie](https://github.com/predicteur/Serie/objet-Serie)
 
-[Objet Compactor-Compressor](https://github.com/predicteur/Serie/objet-compactor---compressor)
+[Objet Compactor-Compressor](https://github.com/predicteur/Serie/objets-Compactor---Compressor)
 ## English version
-[wiki](https://github.com/predicteur/Serie/wiki)
+[Mesure object](https://github.com/predicteur/Serie/Mesure-object)
 
-[wiki](https://github.com/predicteur/Serie/wiki)
+[Serie object](https://github.com/predicteur/Serie/Serie-object)
 
-[wiki](https://github.com/predicteur/Serie/wiki)
+[Compactor-Compressor object](https://github.com/predicteur/Serie/Compactor---Compressor-object)
