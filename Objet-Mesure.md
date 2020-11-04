@@ -23,7 +23,7 @@ L'objet Mesure est composé des attributs suivants :
     * Mesure avec le nombre et longueur des données mais sans les noms
     * Mesure complète (avec nombre, longueur et noms)
 
-* **operateurs :** The operators [] is used to access to the values of the series.
+* **operateurs :** L'opérateur [] est utilisé pour accéder aux valeurs de la série
 
 * **mise à jour :** Les fonctions sont les suivantes :
     * **refresh()**: Ajoute une nouvelle valeur à toutes les Serie et supprime la dernière
