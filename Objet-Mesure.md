@@ -5,8 +5,8 @@ L'objet Mesure se compose de la liste des données qui définissent une mesure.
 L'objet Mesure est composé des attributs suivants :
 * **Nom :** Chaine de caractères (nom de la mesure)
 * liste d'objets Serie definie par
-   * **Series :** liste de Serie
-   * **NbSer :** Nombre de Serie de la liste
+   * **Series :** liste des objets Serie
+   * **NbSer :** Nombre d'objets Serie de la liste
    * **LenSer :** Nombre de valeurs qui composent les Serie de la liste
 * liste des attributs (String) définis par
    * **Strs :** liste de String
