@@ -69,6 +69,3 @@ L'affectation (opérateur = surchargé) est utilisée pour copier une série dan
 
 ## Utilisation
 Voir les exemples donnés sur l'utilisation de l'objet Serie.
-
-# Objets Compactor / Compressor 
-Ces deux objets représentent la compression d'une série temporelle (ex pour minimiser les volumes de données envoyés sur un réseau LPWAN).
